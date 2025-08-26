@@ -1,0 +1,28 @@
+
+
+### Synth0
+- just applies a color based on the hue value, if it falls within a range it gets a color 
+- 4 ranges evenly distributed: 
+  - pink 
+  - yellow
+  - blue
+  - purple
+
+
+### Synth1
+- attempt adding an alpha value based on the hue
+
+### Synth2
+#### steps
+- use interpolation on every pixel between the colors 
+- interploate between the color and the color above itself in order
+
+#### results
+- interesting, but doesn't really show the original colors well
+- lower hue is closer to the interpolation middle of two colors, results in other colors
+
+
+### Applying bilateral filter
+- doesn't really do much since dealing w hard edges
+
+### Create mask of hard edges
